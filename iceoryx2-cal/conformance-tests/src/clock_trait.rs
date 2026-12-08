@@ -30,6 +30,8 @@ pub mod clock_trait {
     };
     use iceoryx2_cal::testing::*;
 
+    // TODO: cleanup for all cal conformance tests
+
     // This function removes the simulation clock state storage which is created when
     // the tests run with the TestableSimulationClock. If other clock implementations
     // with time controller support are added, the cleanup needs to be adapted.
